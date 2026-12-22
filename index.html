@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>The Meridian | Mumbai</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <header><div class="hotel-brand">
+    <img src="../logo.png" alt="Hotel Logo" class="logo">
+
+    <div class="hotel-text">
+        <h1>THE MERIDIAN</h1>
+        <p>BUSINESS HOTEL · MUMBAI</p>
+    </div>
+</div>
+<button class="menu"
+            aria-label="Toggle navigation" aria-expanded="false">☰</button>
+        <nav><a href="#home">Home</a><a href="#rooms">Stay</a><a href="#meetings">Meetings</a><a
+                href="#amenities">Amenities</a><a class="btn" href="#booking">Book your stay</a></nav>
+    </header>
+    <main>
+        <section id="home" class="hero">
+            <div class="hero-copy"><span class="eyebrow">MUMBAI · INDIA</span>
+                <h1>Where business<br>meets comfort.</h1>
+                <p>A refined urban retreat for productive days and restful nights.</p><a class="btn"
+                    href="#rooms">Explore your stay →</a>
+            </div>
+            <form id="booking"><label>Check-in<input type="date" id="arrival" required></label><label>Check-out<input
+                        type="date" id="departure" required></label><label>Guests<select id="guests">
+                        <option>1 adult</option>
+                        <option>2 adults</option>
+                        <option>3 adults</option>
+                    </select></label><button class="btn" type="submit">Check availability →</button>
+                <p id="booking-message" role="status"></p>
+            </form>
+        </section>
+        <section id="rooms" class="section">
+            <div class="intro"><span class="eyebrow">REST. RECHARGE. REPEAT.</span>
+                <h2>Designed for your downtime.</h2>
+                <p>Thoughtful spaces with dedicated work areas and all the comforts of home.</p>
+            </div>
+            <div class="rooms">
+                <article><img
+                        src="https://images.unsplash.com/photo-1611892440504-42a792e24d32?auto=format&fit=crop&w=1000&q=85"
+                        alt="Elegant hotel bedroom">
+                    <div class="details"><span class="eyebrow">01 / STAY</span>
+                        <h3>Executive Room</h3>
+                        <p>King bed · Work desk · High-speed Wi-Fi</p><a href="#booking">Book this room →</a>
+                    </div>
+                </article>
+                <article><img
+                        src="https://images.unsplash.com/photo-1566665797739-1674de7a421a?auto=format&fit=crop&w=1000&q=85"
+                        alt="Spacious premium hotel room">
+                    <div class="details"><span class="eyebrow">02 / STAY</span>
+                        <h3>Business Suite</h3>
+                        <p>Spacious living area · Workspace · Premium comfort</p><a href="#booking">Book this suite
+                            →</a>
+                    </div>
+                </article>
+            </div>
+        </section>
+        <section id="meetings" class="meeting"><img
+                src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1200&q=85"
+                alt="Modern corporate meeting space">
+            <div><span class="eyebrow">MEET WITH PURPOSE</span>
+                <h2>Great ideas deserve great spaces.</h2>
+                <p>From focused boardroom discussions to corporate gatherings, discover flexible spaces designed around
+                    your business.</p>
+                <p>AV facilities · High-speed connectivity · Event support</p><a class="btn" href="#booking">Plan your
+                    visit →</a>
+            </div>
+        </section>
+        <section id="amenities" class="section amenities">
+            <div class="intro"><span class="eyebrow">BEYOND THE ROOM</span>
+                <h2>Everything you need, in one place.</h2>
+            </div>
+            <div class="perks">
+                <article><span>◎</span>
+                    <h3>Connected work</h3>
+                    <p>High-speed Wi-Fi and dedicated workspaces.</p>
+                </article>
+                <article><span>◇</span>
+                    <h3>All-day dining</h3>
+                    <p>Fresh flavours to fuel your busy schedule.</p>
+                </article>
+                <article><span>↗</span>
+                    <h3>Seamless travel</h3>
+                    <p>Airport transfer assistance on request.</p>
+                </article>
+                <article><span>＋</span>
+                    <h3>Wellness</h3>
+                    <p>Make time for yourself at the fitness centre.</p>
+                </article>
+            </div><a class="btn" href="#booking">Book your Mumbai stay →</a>
+        </section>
+    </main>
+    <footer><a class="brand" href="#home">THE MERIDIAN<small>BUSINESS HOTEL · MUMBAI</small></a>
+        <p>Designed for the modern business traveller.</p><small>Fictional hotel · Visual design concept · 2026</small>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
